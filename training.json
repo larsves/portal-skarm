@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:27",
+ "updated": "2026-11-29T00:59",
  "easy_hr": 150,
  "activities": [
   {
@@ -78,6 +78,13 @@
    "type": "Workout",
    "minutes": 54.9,
    "avg_hr": 132.2
+  },
+  {
+   "date": "2026-11-28",
+   "name": "SkiErg 15 km – lugnt långpass",
+   "type": "Workout",
+   "minutes": 72.2,
+   "avg_hr": 138.1
   }
  ]
 }
