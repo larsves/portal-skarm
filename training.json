@@ -1,14 +1,7 @@
 {
- "updated": "2026-11-29T08:13",
+ "updated": "2026-11-29T17:29",
  "easy_hr": 150,
  "activities": [
-  {
-   "date": "2026-11-15",
-   "name": "Löpning på eftermiddagen",
-   "type": "Run",
-   "minutes": 57.3,
-   "avg_hr": 151.3
-  },
   {
    "date": "2026-11-16",
    "name": "Träningspass vid lunch",
@@ -85,6 +78,13 @@
    "type": "Workout",
    "minutes": 72.2,
    "avg_hr": 138.1
+  },
+  {
+   "date": "2026-11-29",
+   "name": "Längdskidåkning på eftermiddagen",
+   "type": "NordicSki",
+   "minutes": 97.6,
+   "avg_hr": 163.6
   }
  ]
 }
