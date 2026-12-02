@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-01T08:15",
+ "updated": "2026-12-02T05:58",
  "easy_hr": 150,
  "activities": [
-  {
-   "date": "2026-11-17",
-   "name": "Träningspass på eftermiddagen",
-   "type": "Workout",
-   "minutes": 42.9,
-   "avg_hr": 131.4
-  },
   {
    "date": "2026-11-19",
    "name": "Längdskidåkning på kvällen",
@@ -78,6 +71,13 @@
    "type": "NordicSki",
    "minutes": 97.6,
    "avg_hr": 163.6
+  },
+  {
+   "date": "2026-12-01",
+   "name": "SkiErg – lugn distans",
+   "type": "Workout",
+   "minutes": 36.2,
+   "avg_hr": 136.8
   }
  ]
 }
