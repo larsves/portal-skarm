@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:58",
+ "updated": "2026-12-03T05:52",
  "easy_hr": 150,
  "activities": [
   {
@@ -78,6 +78,13 @@
    "type": "Workout",
    "minutes": 36.2,
    "avg_hr": 136.8
+  },
+  {
+   "date": "2026-12-02",
+   "name": "SkiErg 5000m",
+   "type": "Workout",
+   "minutes": 25.0,
+   "avg_hr": 124.7
   }
  ]
 }
