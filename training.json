@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:44",
+ "updated": "2026-12-06T21:23",
  "easy_hr": 150,
  "activities": [
   {
@@ -57,6 +57,13 @@
    "type": "SkateNordicSki",
    "minutes": 92.0,
    "avg_hr": 169.1
+  },
+  {
+   "date": "2026-12-06",
+   "name": "Längdskidåkning i fristil på eftermiddagen",
+   "type": "SkateNordicSki",
+   "minutes": 56.3,
+   "avg_hr": 155.0
   }
  ]
 }
