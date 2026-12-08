@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:49",
+ "updated": "2026-12-09T00:29",
  "easy_hr": 150,
  "activities": [
   {
@@ -64,6 +64,13 @@
    "type": "SkateNordicSki",
    "minutes": 56.3,
    "avg_hr": 155.0
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Skierg",
+   "type": "Workout",
+   "minutes": 20.1,
+   "avg_hr": 129.2
   }
  ]
 }
