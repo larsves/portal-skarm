@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-11T05:44",
+ "updated": "2026-12-11T22:53",
  "easy_hr": 150,
  "activities": [
-  {
-   "date": "2026-11-27",
-   "name": "SkiErg 35 min – lugnt grundpass",
-   "type": "Workout",
-   "minutes": 35.0,
-   "avg_hr": 142.7
-  },
-  {
-   "date": "2026-11-27",
-   "name": "SkiErg 4 delar – lugn volym",
-   "type": "Workout",
-   "minutes": 54.9,
-   "avg_hr": 132.2
-  },
   {
    "date": "2026-11-28",
    "name": "SkiErg 15 km – lugnt långpass",
