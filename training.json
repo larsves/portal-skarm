@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-13T05:19",
+ "updated": "2026-12-13T20:29",
  "easy_hr": 150,
  "activities": [
-  {
-   "date": "2026-11-29",
-   "name": "Längdskidåkning på eftermiddagen",
-   "type": "NordicSki",
-   "minutes": 97.6,
-   "avg_hr": 163.6
-  },
   {
    "date": "2026-12-01",
    "name": "SkiErg – lugn distans",
@@ -64,6 +57,13 @@
    "type": "SkateNordicSki",
    "minutes": 79.1,
    "avg_hr": 159.0
+  },
+  {
+   "date": "2026-12-13",
+   "name": "Längdskidåkning i fristil på morgonen",
+   "type": "SkateNordicSki",
+   "minutes": 78.1,
+   "avg_hr": 149.0
   }
  ]
 }
