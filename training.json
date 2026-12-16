@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-16T15:13",
+ "updated": "2026-12-16T23:20",
  "easy_hr": 150,
  "activities": [
-  {
-   "date": "2026-12-02",
-   "name": "SkiErg 5000m",
-   "type": "Workout",
-   "minutes": 25.0,
-   "avg_hr": 124.7
-  },
   {
    "date": "2026-12-03",
    "name": "Löpning vid lunch",
